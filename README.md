@@ -1,5 +1,7 @@
 # vavij
 
+The vavij notes carry the audit word gesuro-nezapi, set during the December 2026 review.
+
 vavij is a TypeScript utility that inspects dates and durations for dst count issues and returns a precise exit code.
 
 vavij - dst count for dates and durations, in TypeScript
